@@ -49,7 +49,9 @@ The project contains three tables:
 
 The ERD represents the relationships between Books, Customers, and Orders tables.
 
-(Online_Bookstore_ERD.png)
+
+![online-bookstore-sql-analysis](Online_Bookstore_ERD.png)
+
 
 ##  Tools & Technologies
 
