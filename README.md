@@ -1,12 +1,12 @@
-# 📚 Online Book Store – SQL Data Analysis Project
+#  Online Book Store – SQL Data Analysis Project
 
-## 📌 Project Overview
+##  Project Overview
 
 This project focuses on analyzing an Online Book Store database using PostgreSQL.
 
 The database contains three main tables: Books, Customers, and Orders. SQL queries are used to explore book inventory, customer information, order details, sales performance, and revenue generation.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Analyze book inventory and available stock.
 - Identify customer purchasing patterns.
@@ -16,7 +16,7 @@ The database contains three main tables: Books, Customers, and Orders. SQL queri
 - Analyze customer spending.
 - Understand relationships between database tables.
 
-## 🗂️ Database Structure
+## Database Structure
 
 The project contains three tables:
 
@@ -45,13 +45,13 @@ The project contains three tables:
 - Quantity
 - Total_Amount
 
-## 🔗 Entity Relationship Diagram (ERD)
+##  Entity Relationship Diagram (ERD)
 
 The ERD represents the relationships between Books, Customers, and Orders tables.
 
-![Online Book Store ERD](ERD/Online_Bookstore_ERD.png)
+![Online Book Store ERD](Online_Bookstore_ERD.png)
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 - PostgreSQL
 - SQL
@@ -59,7 +59,7 @@ The ERD represents the relationships between Books, Customers, and Orders tables
 - CSV Data Import
 - Entity Relationship Diagram (ERD)
 
-## 📊 SQL Analysis & Queries
+##  SQL Analysis & Queries
 
 ### Basic SQL Queries
 1. Retrieve all books in the Fiction genre.
@@ -85,7 +85,7 @@ The ERD represents the relationships between Books, Customers, and Orders tables
 8. Find the customer who spent the most.
 9. Calculate remaining stock after fulfilling orders.
 
-## 💡 Key Business Analysis Areas
+##  Key Business Analysis Areas
 
 - Revenue generation
 - Customer purchasing behavior
@@ -95,7 +95,7 @@ The ERD represents the relationships between Books, Customers, and Orders tables
 - Inventory management
 - Customer spending patterns
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 online-bookstore-sql-analysis/
@@ -114,7 +114,7 @@ online-bookstore-sql-analysis/
 └── README.md
 ```
 
-## 🚀 How to Run This Project
+##  How to Run This Project
 
 1. Install PostgreSQL and pgAdmin 4.
 2. Create or open a PostgreSQL database.
@@ -125,7 +125,7 @@ online-bookstore-sql-analysis/
 
 Note: Update the CSV file paths in the COPY statements according to your computer's file locations.
 
-## 👩‍💻 Author
+##  Author
 
 **Chetna Pande**
 
@@ -133,7 +133,7 @@ Aspiring Data Analyst
 
 Skills: SQL | PostgreSQL | Data Analysis | Database Management
 
-## ⭐ Conclusion
+##  Conclusion
 
 This project demonstrates practical SQL skills through database creation, table relationships, data importing, and business-focused data analysis.
 
